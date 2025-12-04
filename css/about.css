@@ -1,0 +1,157 @@
+/* ===================== RESET ===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fffafc;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===================== CONTAINER ===================== */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ===================== HEADER ===================== */
+.site-header {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  color: #b88b4a;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  color: #b88b4a;
+}
+
+.btn-nav {
+  background: #b88b4a;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+/* ===================== HERO ===================== */
+.about-hero {
+  padding: 80px 0;
+  text-align: center;
+  background: linear-gradient(135deg, #ffe6f1, #fff);
+}
+
+.about-hero h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.about-hero p {
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 1rem;
+  color: #555;
+}
+
+/* ===================== OUR STORY ===================== */
+.our-story {
+  padding: 60px 0;
+}
+
+.our-story h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #b88b4a;
+}
+
+.our-story p {
+  margin-bottom: 15px;
+  color: #555;
+}
+
+/* ===================== OUR VALUES ===================== */
+.our-values {
+  padding: 60px 0;
+}
+
+.our-values h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #b88b4a;
+}
+
+.our-values ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.our-values li {
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+/* ===================== FOOTER ===================== */
+.site-footer {
+  background: #f9f5f0;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.footer-links {
+  margin-top: 10px;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #b88b4a;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 768px) {
+  .about-hero h2 {
+    font-size: 2rem;
+  }
+}

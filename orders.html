@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Place Your Order - Your Beauty Brand</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/orders.css" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container" style="display:flex; justify-content:space-between; align-items:center; padding:15px 0;">
+      <h1 class="logo">Your Beauty Brand</h1>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="orders.html" class="active btn-nav">Orders</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ORDER FORM SECTION -->
+  <section class="section container">
+    <div class="glass-card" style="max-width:600px; margin:auto;">
+      <h2 class="section-title" style="font-size:1.8rem; margin-bottom:10px; color:#b88b4a;">Place Your Order</h2>
+      <p style="text-align:center; margin-bottom:20px; color:#555;">
+        Fill out the form below to submit your custom order. We’ll get back to you within 24 hours.
+      </p>
+
+      <form id="orderForm" enctype="multipart/form-data">
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" required placeholder="Your Full Name">
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required placeholder="your@email.com">
+
+        <label for="product">Select Product</label>
+        <select id="product" name="product" required>
+          <option value="">-- Choose a Product --</option>
+          <option value="nail-polish">Custom Nail Polish</option>
+          <option value="lipstick">Custom Lipstick</option>
+          <option value="makeup-kit">Full Makeup Kit</option>
+        </select>
+
+        <label for="quantity">Quantity</label>
+        <input type="number" id="quantity" name="quantity" min="1" required>
+
+        <label for="notes">Order Notes / Branding Instructions</label>
+        <textarea id="notes" name="notes" placeholder="Please include my salon logo"></textarea>
+
+        <!-- Logo Upload -->
+        <label for="logoUpload">Upload Your Logo (optional)</label>
+        <input type="file" id="logoUpload" name="logoUpload" accept=".jpg,.jpeg,.png,.svg">
+
+        <!-- Logo Design Request -->
+        <label>Need a Logo Designed?</label>
+        <div class="logo-request-options" style="margin-bottom:20px;">
+          <div style="display:flex; gap:8px; align-items:center; margin-bottom:5px;">
+            <input type="radio" id="requestDesignYes" name="logoRequest" value="yes">
+            <label for="requestDesignYes">Yes, I want your team to design my logo</label>
+          </div>
+
+          <div style="display:flex; gap:8px; align-items:center;">
+            <input type="radio" id="requestDesignNo" name="logoRequest" value="no" checked>
+            <label for="requestDesignNo">No, I will upload my own logo</label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-primary" style="width:100%;">Submit Order</button>
+        <p id="formMessage" style="margin-top:15px; text-align:center; display:none;"></p>
+
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Your Beauty Brand. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
+<script src="js/orders.js"></script>

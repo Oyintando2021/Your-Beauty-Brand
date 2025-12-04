@@ -1,0 +1,354 @@
+/* --------------------------------------------------
+   GLOBAL: Reset, Fonts & Base
+-------------------------------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff8f5;
+  color: #333;
+  line-height: 1.6;
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  color: #3b3b3b;
+}
+
+h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+/* --------------------------------------------------
+   HEADER
+-------------------------------------------------- */
+header {
+  background-color: #fff;
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  color: #d63384;
+  font-size: 28px;
+  float: left;
+}
+
+nav {
+  float: right;
+}
+
+nav a {
+  color: #3b3b3b;
+  text-decoration: none;
+  margin-left: 24px;
+  font-weight: 600;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+nav a::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: #d63384;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #d63384;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+header::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+
+/* --------------------------------------------------
+   HOME PAGE SECTIONS
+-------------------------------------------------- */
+
+/* Hero */
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.3)), 
+              url('../images/hero.jpg') center/cover no-repeat;
+  color: #fff;
+  padding: 120px 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin: 0 auto 30px;
+  max-width: 600px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #d63384;
+  color: white;
+  padding: 14px 30px;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #b92c71;
+}
+
+/* How It Works */
+.how-it-works {
+  background-color: #ffe6f1;
+  padding: 80px 0;
+}
+
+.steps {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.step {
+  flex: 1 1 30%;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+  text-align: center;
+}
+
+.step h3 {
+  color: #d63384;
+}
+
+.step p {
+  color: #555;
+  font-size: 15px;
+}
+
+/* Why Choose Us */
+.why-choose-us {
+  background-color: #fff;
+  padding: 80px 0;
+}
+
+.why-choose-us ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.why-choose-us li {
+  background-color: #fff8fb;
+  padding: 20px;
+  border-left: 5px solid #d63384;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+}
+
+
+/* --------------------------------------------------
+   PRODUCTS PAGE
+-------------------------------------------------- */
+
+.products-header {
+  background-color: #fff0f5;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.product-categories {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 40px 0;
+}
+
+.product-card {
+  background: white;
+  width: calc(50% - 10px);
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.product-card h3 {
+  color: #e91e63;
+}
+
+/* --------------------------------------------------
+   ABOUT PAGE
+-------------------------------------------------- */
+.about-hero {
+  background-color: #fdf1f4;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.about-hero h2 {
+  font-size: 32px;
+}
+
+.our-story, .our-values {
+  padding: 40px 0;
+}
+
+.our-story p {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.our-values ul {
+  list-style: none;
+  font-size: 18px;
+  padding-left: 0;
+}
+
+.our-values li {
+  margin-bottom: 10px;
+}
+
+
+/* --------------------------------------------------
+   CONTACT PAGE
+-------------------------------------------------- */
+.contact-container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.contact-container label {
+  display: block;
+  margin: 15px 0 5px;
+  font-weight: 500;
+  color: #555;
+}
+
+.contact-container input,
+.contact-container select,
+.contact-container textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.contact-container button {
+  background: #c2185b;
+  color: #fff;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  width: 100%;
+  cursor: pointer;
+}
+
+.contact-container button:hover {
+  background: #a3154d;
+}
+
+
+/* --------------------------------------------------
+   FOOTER
+-------------------------------------------------- */
+footer {
+  background-color: #fff0f5;
+  padding: 40px 0;
+  text-align: center;
+  color: #555;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  color: #d63384;
+  text-decoration: none;
+}
+
+
+/* --------------------------------------------------
+   RESPONSIVE
+-------------------------------------------------- */
+@media (max-width: 768px) {
+
+  header h1,
+  nav {
+    float: none;
+    text-align: center;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 10px 15px 0;
+  }
+
+  .steps {
+    flex-direction: column;
+  }
+
+  .product-card {
+    width: 100%;
+  }
+
+  .hero h2 {
+    font-size: 2.3rem;
+  }
+}

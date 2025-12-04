@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coming Soon</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Playfair+Display&display=swap" rel="stylesheet">
+<style>
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* THEME */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fffafc;
+  color: #333;
+  line-height: 1.6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  text-align: center;
+}
+
+.container {
+  width: 90%;
+  max-width: 600px;
+  padding: 40px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 30px rgba(0,0,0,0.05);
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  color: #b88b4a;
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+p {
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.email-signup input[type="email"] {
+  padding: 10px;
+  width: 60%;
+  border: 1px solid #b88b4a;
+  border-radius: 10px;
+  margin-right: 10px;
+}
+
+.email-signup button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background-color: #b88b4a;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.email-signup button:hover {
+  background-color: #a07638;
+}
+
+.socials a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #b88b4a;
+  font-weight: 600;
+  transition: transform 0.3s ease;
+}
+
+.socials a:hover {
+  transform: scale(1.2);
+}
+
+@media (max-width: 480px) {
+  .email-signup input[type="email"] {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  .email-signup button {
+    width: 100%;
+  }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>We're Coming Soon!</h1>
+  <p>Our social media platforms are on the way. Stay tuned for updates and exciting content!</p>
+
+  <div class="email-signup">
+    <form>
+      <input type="email" placeholder="Enter your email to get notified" required>
+      <button type="submit">Notify Me</button>
+    </form>
+  </div>
+
+  <div class="socials" style="margin-top:30px;">
+    <a href="#" title="Facebook">Facebook</a>
+    <a href="#" title="Instagram">Instagram</a>
+    <a href="#" title="Twitter">Twitter</a>
+  </div>
+</div>
+</body>
+</html>

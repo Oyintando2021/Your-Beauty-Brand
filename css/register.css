@@ -1,0 +1,182 @@
+/* ===================== RESET ===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fffafc;
+    color: #333;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===================== HEADER ===================== */
+.portal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.portal-header .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: #b88b4a;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #b88b4a;
+}
+
+/* ===================== PORTAL CONTAINER ===================== */
+.portal-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+.portal-card {
+    background: rgba(255,255,255,0.65);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 40px 30px;
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+    transform: translateY(20px);
+    opacity: 0;
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+/* ===================== FADE-IN ANIMATION ===================== */
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===================== PORTAL HEADINGS ===================== */
+.portal-card h1 {
+    margin-bottom: 25px;
+    font-family: 'Playfair Display', serif;
+    color: #b88b4a;
+    font-size: 2rem;
+}
+
+/* ===================== FORM ELEMENTS ===================== */
+.portal-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.portal-card input {
+    padding: 12px 15px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    font-size: 1rem;
+    outline: none;
+    width: 100%;
+}
+
+.portal-card input:focus {
+    border-color: #b88b4a;
+}
+
+/* ===================== BUTTONS ===================== */
+.btn {
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    border: none;
+    transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn.primary {
+    background: #b88b4a;
+    color: #fff;
+}
+
+.btn.primary:hover {
+    background: #a07638;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.btn.secondary {
+    background: #fff;
+    color: #b88b4a;
+    border: 2px solid #b88b4a;
+}
+
+.btn.secondary:hover {
+    background: #f9f5f0;
+    transform: translateY(-2px);
+}
+
+/* ===================== LINKS ===================== */
+.portal-card p a {
+    color: #b88b4a;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.portal-card p a:hover {
+    color: #a07638;
+    text-decoration: underline;
+}
+
+/* ===================== FOOTER ===================== */
+.portal-footer {
+    text-align: center;
+    padding: 20px;
+    background: #f9f5f0;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 480px) {
+    .portal-card {
+        padding: 30px 20px;
+    }
+
+    .portal-card h1 {
+        font-size: 1.6rem;
+    }
+
+    .btn {
+        font-size: 0.9rem;
+        padding: 10px 20px;
+    }
+}

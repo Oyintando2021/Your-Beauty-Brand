@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Makeup Products - Your Beauty Brand</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./test.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Your Beauty Brand</h1>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="products.html" class="active btn-nav">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="orders.html" class="btn-nav">Orders</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="category-hero">
+    <div class="container">
+      <h2>Makeup Products</h2>
+      <p>Customize your beauty line with ease. Click "Customize" on any product to select shades, upload logos, and add branding instructions.</p>
+    </div>
+  </section>
+
+  <!-- CATEGORY FILTERS -->
+  <section class="filters container">
+    <button class="filter-btn active" data-category="all">All</button>
+    <button class="filter-btn" data-category="nails">Nails</button>
+    <button class="filter-btn" data-category="lips">Lips</button>
+    <button class="filter-btn" data-category="face">Face</button>
+    <button class="filter-btn" data-category="eyes">Eyes</button>
+  </section>
+
+  <!-- PRODUCT GRID -->
+  <div class="product-card" data-category="lips">
+  <img src="./images/lipsticks.jpg.webp" alt="Custom Lipstick">
+  <h3>Custom Lipstick</h3>
+  <p>Select your shade(s) and branding. If your color isn’t listed, you can add a custom color.</p>
+
+  <div class="lip-types">
+    <label><strong>Type:</strong></label><br>
+    <input type="checkbox" id="matte" name="lipType" value="Matte">
+    <label for="matte">Matte</label><br>
+    <input type="checkbox" id="glossy" name="lipType" value="Glossy">
+    <label for="glossy">Glossy</label><br>
+    <input type="checkbox" id="liquid" name="lipType" value="Liquid">
+    <label for="liquid">Liquid</label><br>
+  </div>
+
+  <div class="lip-colors">
+    <label><strong>Colours:</strong></label><br>
+    <input type="checkbox" id="rubyRed" name="lipColor" value="Ruby Red">
+    <label for="rubyRed">Ruby Red</label><br>
+    <input type="checkbox" id="rosePink" name="lipColor" value="Rose Pink">
+    <label for="rosePink">Rose Pink</label><br>
+    <input type="checkbox" id="plum" name="lipColor" value="Plum">
+    <label for="plum">Plum</label><br>
+    <input type="checkbox" id="nudeBeige" name="lipColor" value="Nude Beige">
+    <label for="nudeBeige">Nude Beige</label><br>
+    <input type="checkbox" id="customColor" name="lipColor" value="Custom">
+    <label for="customColor">Request a Color</label>
+    <input type="text" placeholder="Enter custom color" class="custom-color-input"><br>
+  </div>
+
+  <button class="btn btn-primary customize-btn" data-product="Custom Lipstick">Submit</button>
+</div>
+
+    <div class="product-card">
+      <img src="images/blush.jpg" alt="Custom Blush">
+      <h3>Custom Blush</h3>
+      <p>Select colors and branding for your salon.</p>
+      <button class="btn btn-primary customize-btn" data-product="Custom Blush">Customize</button>
+    </div>
+    <div class="product-card">
+      <img src="images/eyeshadow.jpg" alt="Custom Eyeshadow Palette">
+      <h3>Custom Eyeshadow Palette</h3>
+      <p>Create your own palette with multiple shades.</p>
+      <button class="btn btn-primary customize-btn" data-product="Custom Eyeshadow Palette">Customize</button>
+    </div>
+    <div class="product-card">
+      <img src="images/mascara.jpg" alt="Custom Mascara">
+      <h3>Custom Mascara</h3>
+      <p>Choose formula and packaging for your brand.</p>
+      <button class="btn btn-primary customize-btn" data-product="Custom Mascara">Customize</button>
+    </div>
+    <div class="product-card">
+      <img src="images/lipgloss.jpg" alt="Custom Lip Gloss">
+      <h3>Custom Lip Gloss</h3>
+      <p>Select color and branding options.</p>
+      <button class="btn btn-primary customize-btn" data-product="Custom Lip Gloss">Customize</button>
+    </div>
+    <div class="product-card">
+      <img src="images/foundation.jpg" alt="Custom Foundation">
+      <h3>Custom Foundation</h3>
+      <p>Choose shade, finish, and branding.</p>
+      <button class="btn btn-primary customize-btn" data-product="Custom Foundation">Customize</button>
+    </div>
+    <div class="product-card">
+      <img src="images/concealer.jpg" alt="Custom Concealer">
+      <h3>Custom Concealer</h3>
+      <p>Select shade and logo branding.</p>
+      <button class="btn btn-primary customize-btn" data-product="Custom Concealer">Customize</button>
+    </div>
+    <div class="product-card">
+      <img src="images/highlighter.jpg" alt="Custom Highlighter">
+      <h3>Custom Highlighter</h3>
+      <p>Pick color and add your branding.</p>
+      <button class="btn btn-primary customize-btn" data-product="Custom Highlighter">Customize</button>
+    </div>
+    <div class="product-card">
+      <img src="images/eyeliner.jpg" alt="Custom Eyeliner">
+      <h3>Custom Eyeliner</h3>
+      <p>Choose color and style packaging.</p>
+      <button class="btn btn-primary customize-btn" data-product="Custom Eyeliner">Customize</button>
+    </div>
+    <div class="product-card">
+      <img src="images/bronzer.jpg" alt="Custom Bronzer">
+      <h3>Custom Bronzer</h3>
+      <p>Pick shades and branding options.</p>
+      <button class="btn btn-primary customize-btn" data-product="Custom Bronzer">Customize</button>
+    </div>
+  </section>
+
+  <!-- CUSTOMIZATION MODAL -->
+  <div id="customizeModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h3 id="modalTitle">Customize Product</h3>
+
+      <form id="customForm">
+        <label for="modalShade">Select Shade / Base Color</label>
+        <select id="modalShade" name="shade" required>
+          <option value="">-- Choose Shade --</option>
+          <option value="ruby-red">Ruby Red</option>
+          <option value="rose-pink">Rose Pink</option>
+          <option value="plum">Plum</option>
+          <option value="nude-beige">Nude Beige</option>
+          <option value="coral">Coral</option>
+          <option value="mauve">Mauve</option>
+          <option value="berry">Berry</option>
+          <option value="wine">Wine</option>
+          <option value="peach">Peach</option>
+          <option value="cherry">Cherry</option>
+          <option value="custom">Custom Color Request</option>
+        </select>
+
+        <label for="modalQuantity">Quantity</label>
+        <input type="number" id="modalQuantity" name="quantity" min="1" value="1" required>
+
+        <label for="modalNotes">Branding / Notes</label>
+        <textarea id="modalNotes" name="notes" placeholder="Include logo or special instructions"></textarea>
+
+        <label for="modalLogoUpload">Upload Your Logo (optional)</label>
+        <input type="file" id="modalLogoUpload" name="logoUpload" accept=".jpg,.jpeg,.png,.svg">
+
+        <label>Need a Logo Designed?</label>
+        <div class="logo-request-options">
+          <input type="radio" id="modalRequestYes" name="logoRequest" value="yes">
+          <label for="modalRequestYes">Yes, design my logo</label><br>
+          <input type="radio" id="modalRequestNo" name="logoRequest" value="no" checked>
+          <label for="modalRequestNo">No, I will upload my own logo</label>
+        </div>
+
+        <button type="submit">Submit Custom Order</button>
+        <p id="modalFormMessage" style="margin-top:15px; text-align:center; display:none;"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Your Beauty Brand. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    // Modal logic
+    const modal = document.getElementById('customizeModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const closeModal = modal.querySelector('.close');
+    const customizeButtons = document.querySelectorAll('.customize-btn');
+
+    customizeButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        const productName = button.dataset.product;
+        modalTitle.textContent = `Customize ${productName}`;
+        modal.classList.add('show');
+      });
+    });
+
+    closeModal.addEventListener('click', () => {
+      modal.classList.remove('show');
+    });
+
+    window.addEventListener('click', e => {
+      if(e.target === modal) modal.classList.remove('show');
+    });
+
+    // Form submission feedback
+    const customForm = document.getElementById('customForm');
+    const modalFormMessage = document.getElementById('modalFormMessage');
+
+    customForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      const shade = customForm.shade.value;
+      const quantity = customForm.quantity.value;
+
+      if(!shade || !quantity){
+        modalFormMessage.style.display='block';
+        modalFormMessage.style.color='red';
+        modalFormMessage.textContent='Please fill all required fields.';
+        return;
+      }
+
+      modalFormMessage.style.display='block';
+      modalFormMessage.style.color='#b88b4a';
+      modalFormMessage.textContent=`Thank you! Your ${modalTitle.textContent} order has been submitted.`;
+
+      customForm.reset();
+    });
+  </script>
+
+</body>
+</html>

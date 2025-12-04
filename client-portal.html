@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Client Portal - Your Beauty Brand</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/client-portal.css" />
+</head>
+<body class="portal-body">
+
+  <!-- HEADER -->
+  <header class="site-header glass-nav">
+    <div class="container header-flex">
+      <h1 class="logo">✨ Your Beauty Brand</h1>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PORTAL CARD -->
+  <section class="portal-section">
+    <div class="portal-card glass-card fade-in">
+      <h2>Welcome Back</h2>
+      <p class="subtitle">Access your personalized beauty dashboard</p>
+
+      <div class="portal-buttons">
+        <button class="btn-gold" id="loginBtn">Login</button>
+        <button class="btn-outline" id="registerBtn">Register</button>
+        <a href="guest-home.html" class="btn-outline">Continue as Guest</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGIN MODAL -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content glass-card slide-up">
+      <span class="close" id="closeLogin">&times;</span>
+      <h3>Sign In</h3>
+      <form>
+        <input type="email" placeholder="Email Address" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit" class="btn-gold">Login</button>
+      </form>
+      <p class="switch-text">New client? <a href="#" id="switchToRegister">Create an account</a></p>
+    </div>
+  </div>
+
+  <!-- REGISTER MODAL -->
+  <div id="registerModal" class="modal">
+    <div class="modal-content glass-card slide-up">
+      <span class="close" id="closeRegister">&times;</span>
+      <h3>Create Account</h3>
+      <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit" class="btn-gold">Register</button>
+      </form>
+      <p class="switch-text">Already a client? <a href="#" id="switchToLogin">Sign in here</a></p>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer glass-nav">
+    <div class="container">
+      <p>&copy; 2025 Your Beauty Brand. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="./js/portal-menu.js"></script>
+</body>
+</html>

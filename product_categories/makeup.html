@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Makeup Products - Your Beauty Brand</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./../product_category_css/makeup.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Your Beauty Brand</h1>
+      <nav class="main-nav">
+        <a href="./../index.html">Home</a>
+        <a href="./../products.html" class="active btn-nav">Products</a>
+        <a href="./../about.html">About</a>
+        <a href="./../contact.html">Contact</a>
+        <a href="./../orders.html" class="btn-nav">Orders</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="category-hero">
+    <div class="container">
+      <h2>Makeup Products</h2>
+      <p>Select your products and customize shades with quantities. Click "Customize" to start.</p>
+    </div>
+  </section>
+
+  <!-- PRODUCT GRID -->
+  <section class="product-grid container">
+    <div class="product-card">
+      <img src="./../images/lipsticks.jpg.webp" alt="Custom Lipstick">
+      <h3>Lips</h3>
+      <p>Choose your shades and branding.</p>
+      <button class="btn btn-primary customize-btn" data-product="Custom Lipstick">Customize</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./../images/nails.jpg" alt="Custom Nails">
+      <h3>Nails</h3>
+      <p>Select type and colours</p>
+      <button class="btn btn-primary customize-btn" data-product="Custom Nails">Customize</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./../images/blush.jpg" alt="Custom Blush">
+      <h3>Blush</h3>
+      <p>Select colours and branding.</p>
+      <button class="btn btn-primary customize-btn" data-product="Custom Blush">Customize</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./../images/eyeshadow.jpg" alt="Custom Eyeshadow Palette">
+      <h3>Eyeshadow Palette</h3>
+      <p>Create your own palette with multiple shades.</p>
+      <button class="btn btn-primary customize-btn" data-product="Custom Eyeshadow Palette">Customize</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./../images/mascara.jpg" alt="Custom Mascara">
+      <h3>Mascara</h3>
+      <p>Choose formula and packaging for your brand.</p>
+      <button class="btn btn-primary customize-btn" data-product="Custom Mascara">Customize</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./../images/lip gloss.jpg.webp" alt="Custom Lip Gloss">
+      <h3>Lip Gloss</h3>
+      <p>Select color and branding options.</p>
+      <button class="btn btn-primary customize-btn" data-product="Custom Lip Gloss">Customize</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./../images/foundation.jpg" alt="Custom Foundation">
+      <h3>Foundation</h3>
+      <p>Choose shade, finish, and branding.</p>
+      <button class="btn btn-primary customize-btn" data-product="Custom Foundation">Customize</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./../images/CONCEALER.jpg" alt="Custom Concealer">
+      <h3>Concealer</h3>
+      <p>Select shade and branding.</p>
+      <button class="btn btn-primary customize-btn" data-product="Custom Concealer">Customize</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./../images/highlighters.jpg" alt="Custom Highlighter">
+      <h3>Highlighter</h3>
+      <p>Pick color and add your branding.</p>
+      <button class="btn btn-primary customize-btn" data-product="Custom Highlighter">Customize</button>
+    </div>
+    
+    <div class="product-card">
+      <img src="./../images/eyeliner.jpg" alt="Custom Eyeliner">
+      <h3>Eyeliner</h3>
+      <p>Choose color and style packaging.</p>
+      <button class="btn btn-primary customize-btn" data-product="Custom Eyeliner">Customize</button>
+    </div>
+
+  </section>
+
+  <!-- CUSTOMIZATION MODAL -->
+  <div id="customizeModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h3 id="modalTitle">Customize Product</h3>
+
+      <div id="shadeContainer">
+        <p>Select shades and quantity for each:</p>
+        <div class="shade-grid" id="shadeGrid"></div>
+      </div>
+
+      <button id="addToCartBtn" class="btn btn-primary">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- CART -->
+  <section class="section container">
+    <div class="glass-card" style="max-width:700px; margin:auto;">
+      <h2>My Selection / Bucket</h2>
+      <ul id="cartList"></ul>
+      <button id="checkoutBtn" class="btn btn-primary" style="margin-top:15px;">Proceed to Checkout</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Your Beauty Brand. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- JS FILE -->
+  <script src="./../js/makeup.js" defer></script>
+
+</body>
+</html>

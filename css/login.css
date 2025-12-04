@@ -1,0 +1,186 @@
+/* ===================== RESET ===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===================== BODY ===================== */
+body {
+  background: linear-gradient(135deg, #ffe6f1, #fffafc);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===================== HEADER ===================== */
+.portal-header {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.portal-header .logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  color: #b88b4a;
+}
+
+.portal-header .nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.portal-header .nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.portal-header .nav-links a:hover {
+  color: #b88b4a;
+}
+
+/* ===================== PORTAL CONTAINER ===================== */
+.portal-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 20px;
+}
+
+/* ===================== PORTAL CARD ===================== */
+.portal-card {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 40px 30px;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.portal-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.15);
+}
+
+.portal-card h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  color: #b88b4a;
+  margin-bottom: 25px;
+}
+
+.portal-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.portal-card input {
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+  outline: none;
+  width: 100%;
+}
+
+.portal-card button.btn {
+  padding: 12px;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  background: #b88b4a;
+  color: #fff;
+  transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.portal-card button.btn:hover {
+  background: #a07638;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.portal-card p a {
+  color: #b88b4a;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.portal-card p a:hover {
+  text-decoration: underline;
+}
+
+/* ===================== MODAL (if needed later) ===================== */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+  backdrop-filter: blur(4px);
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.modal.show {
+  display: flex;
+  animation: fadeIn 0.3s ease forwards;
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* ===================== FOOTER ===================== */
+.portal-footer {
+  text-align: center;
+  padding: 20px 0;
+  background: rgba(255,255,255,0.8);
+  backdrop-filter: blur(10px);
+  font-size: 0.9rem;
+  color: #555;
+  box-shadow: 0 -4px 10px rgba(0,0,0,0.05);
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 480px) {
+  .portal-card {
+    padding: 30px 20px;
+  }
+
+  .portal-card h1 {
+    font-size: 1.6rem;
+  }
+
+  .portal-card button.btn {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+
+  .portal-header .nav-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
